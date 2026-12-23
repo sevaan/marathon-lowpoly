@@ -1,18 +1,20 @@
-# Marathon — low-poly test
+# Marathon — low poly
 
 **Play:** https://sevaan.github.io/marathon-lowpoly/
 
-490 BC. The last three kilometres into Athens, carrying the news from Marathon. A test of a low-poly look for the game.
+490 BC. The whole road, about 40 km, from the battlefield at Marathon to Athens, carrying the news of victory. Eight stages, the herms that marked the road, the people and animals along the way, and eight things on the road that you answer with your pace alone.
 
 ## Controls
 - **A / D** (or the arrow keys): left foot, right foot, alternately. Every stride is a press.
 - **Phone:** tap the left or right half of the screen.
+- **Before the first stride:** keys **1–8** jump to the start of a stage. Your progress is saved at each herm.
 - **Camera:** drag with the mouse to look around him; scroll or pinch to zoom; **C** resets. Left alone, the camera drifts slowly round him.
 
 ## What's here
-The terrain, road, house plots and townspeople come from the game's world generator. The Old Temple of Athena on the
+The terrain, road, farms, coast and people come from the game's world generator. The statues and herms are painted, as
+they were. The Old Temple of Athena on the
 Acropolis (built about 525–500 BC, burned by the Persians in 480; there was no Parthenon yet) and the Agora with the
-Altar of the Twelve Gods are modelled for this test. Facts on the title cards cite their ancient sources; later legend
+Altar of the Twelve Gods are modelled for the finish. Facts on the title cards cite their ancient sources; later legend
 is labelled as legend.
 
 ## Credits and licences
