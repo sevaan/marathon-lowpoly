@@ -2,7 +2,7 @@
 
 **Play:** https://sevaan.github.io/marathon-lowpoly/
 
-490 BC. The whole road, about 40 km, from the battlefield at Marathon to Athens, carrying the news of victory. Eight stages, the herms that marked the road, the people and animals along the way, and eight things on the road that you answer with your pace alone.
+490 BC. The whole road, about 40 km, from the battlefield at Marathon to Athens, carrying the news of victory. Eight stages, the herms that marked the road, the people and animals along the way, and eight things on the road that you answer with your pace alone. The run ends in the Agora, at the Altar of the Twelve Gods.
 
 ## Controls
 - **A / D** (or the arrow keys): left foot, right foot, alternately. Every stride is a press.
@@ -11,7 +11,7 @@
 - **Camera:** drag with the mouse to look around him; scroll or pinch to zoom; **C** resets. Left alone, the camera drifts slowly round him.
 
 ## What's here
-The terrain, road, farms, coast and people come from the game's world generator. The statues and herms are painted, as
+About a hundred staged scenes line the road: the dead and wounded on the battlefield, fishermen, the vintage, potters, sacrifices, villagers waiting on the walls for news. The terrain, road, farms, coast and people come from the game's world generator. The statues and herms are painted, as
 they were. The Old Temple of Athena on the
 Acropolis (built about 525–500 BC, burned by the Persians in 480; there was no Parthenon yet) and the Agora with the
 Altar of the Twelve Gods are modelled for the finish. Facts on the title cards cite their ancient sources; later legend
